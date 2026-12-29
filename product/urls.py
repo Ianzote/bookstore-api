@@ -1,6 +1,8 @@
 from rest_framework.routers import DefaultRouter
 
-from .views import CategoryViewSet, OrderViewSet, ProductViewSet
+from order.views import OrderViewSet
+
+from .views import CategoryViewSet, ProductViewSet
 
 router = DefaultRouter()
 router.register("product", ProductViewSet)

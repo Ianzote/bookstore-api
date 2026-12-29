@@ -3,7 +3,8 @@ from decimal import Decimal
 from django.test import TestCase
 
 from product.models import Category, Product
-from product.serializers import CategorySerializer, OrderSerializer, ProductSerializer
+from order.serializers import OrderSerializer
+from product.serializers import CategorySerializer, ProductSerializer
 
 
 class SerializerTests(TestCase):

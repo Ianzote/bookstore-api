@@ -1,6 +1,6 @@
 from rest_framework import serializers
 
-from .models import Category, Order, Product
+from .models import Category, Product
 
 
 class CategorySerializer(serializers.ModelSerializer):
@@ -22,8 +22,3 @@ class ProductSerializer(serializers.ModelSerializer):
         return value
 
 
-class OrderSerializer(serializers.ModelSerializer):
-    class Meta:
-        model = Order
-        fields = ["id", "user", "product", "quantity", "created_at"]
-        read_only_fields = ["id", "user", "created_at"]
